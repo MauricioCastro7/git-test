@@ -1,0 +1,293 @@
+{
+
+    "products": [
+
+        {
+
+            "id": "15",
+
+            "sku": "HOME-001",
+
+            "name": "Sartén Antiadherente 30cm",
+
+            "description": "Sartén de aluminio reforzado",
+
+            "basePrice": 89.99,
+
+            "stock": 60,
+
+            "categoryId": "4",
+
+            "providerId": "1",
+
+            "imageUrl": "https://i.pinimg.com/736x/13/2f/34/132f34825cc266138a097bbe53ef217d.jpg",
+
+            "isActive": true,
+
+            "createdAt": "2025-12-11T18:52:13Z",
+
+            "updatedAt": "2025-12-11T18:52:13Z"
+
+        },
+
+        {
+
+            "id": "16",
+
+            "sku": "HOME-002",
+
+            "name": "Juego de Sábanas Queen",
+
+            "description": "Sábanas microfibra ultra suave",
+
+            "basePrice": 159.99,
+
+            "stock": 40,
+
+            "categoryId": "4",
+
+            "providerId": "1",
+
+            "imageUrl": "https://i.pinimg.com/1200x/78/18/c2/7818c2d1efad1f9083e0790c0c255ed3.jpg",
+
+            "isActive": true,
+
+            "createdAt": "2025-12-11T18:52:13Z",
+
+            "updatedAt": "2025-12-11T18:52:13Z"
+
+        },
+
+        {
+
+            "id": "17",
+
+            "sku": "LAP-001",
+
+            "name": "Laptop Dell Inspiron 15",
+
+            "description": "Intel i5, 8GB RAM, 512GB SSD",
+
+            "basePrice": 4999.99,
+
+            "stock": 30,
+
+            "categoryId": "5",
+
+            "providerId": "1",
+
+            "imageUrl": "https://i.pinimg.com/736x/3a/70/02/3a7002b34101b95869af24324e7e0201.jpg",
+
+            "isActive": true,
+
+            "createdAt": "2025-12-11T18:52:13Z",
+
+            "updatedAt": "2025-12-11T18:52:13Z"
+
+        },
+
+        {
+
+            "id": "18",
+
+            "sku": "LAP-002",
+
+            "name": "Laptop Acer Nitro 5",
+
+            "description": "Ryzen 5, 16GB RAM, RTX 3050",
+
+            "basePrice": 6999.99,
+
+            "stock": 15,
+
+            "categoryId": "5",
+
+            "providerId": "1",
+
+            "imageUrl": "https://i.pinimg.com/1200x/7b/a0/67/7ba0674654efb4d3c2774e93e0a850d2.jpg",
+
+            "isActive": true,
+
+            "createdAt": "2025-12-11T18:52:13Z",
+
+            "updatedAt": "2025-12-11T18:52:13Z"
+
+        },
+
+        {
+
+            "id": "11",
+
+            "sku": "CLOTH-001",
+
+            "name": "Camisa Casual Hombre",
+
+            "description": "Camisa manga larga algodón",
+
+            "basePrice": 149.99,
+
+            "stock": 100,
+
+            "categoryId": "2",
+
+            "providerId": "1",
+
+            "imageUrl": "https://i.pinimg.com/736x/56/69/cc/5669cc5fe4c738c827390796ea6bbbe2.jpg",
+
+            "isActive": true,
+
+            "createdAt": "2025-12-11T18:52:13Z",
+
+            "updatedAt": "2025-12-11T18:52:13Z"
+
+        },
+
+        {
+
+            "id": "12",
+
+            "sku": "CLOTH-002",
+
+            "name": "Pantalón Jeans Mujer",
+
+            "description": "Jeans stretch azul",
+
+            "basePrice": 199.99,
+
+            "stock": 80,
+
+            "categoryId": "2",
+
+            "providerId": "1",
+
+            "imageUrl": "https://i.pinimg.com/736x/b8/f9/12/b8f912126d54d58ecb0ac6fc696b4a86.jpg",
+
+            "isActive": true,
+
+            "createdAt": "2025-12-11T18:52:13Z",
+
+            "updatedAt": "2025-12-11T18:52:13Z"
+
+        },
+
+        {
+
+            "id": "13",
+
+            "sku": "FOOD-001",
+
+            "name": "Arroz Blanco 5kg",
+
+            "description": "Arroz premium",
+
+            "basePrice": 45.5,
+
+            "stock": 200,
+
+            "categoryId": "3",
+
+            "providerId": "1",
+
+            "imageUrl": "https://i.pinimg.com/736x/93/c2/5f/93c25f2f27c523c164d6f97b78d11acb.jpg",
+
+            "isActive": true,
+
+            "createdAt": "2025-12-11T18:52:13Z",
+
+            "updatedAt": "2025-12-11T18:52:13Z"
+
+        },
+
+        {
+
+            "id": "14",
+
+            "sku": "FOOD-002",
+
+            "name": "Aceite Vegetal 1L",
+
+            "description": "Aceite de cocina",
+
+            "basePrice": 25,
+
+            "stock": 150,
+
+            "categoryId": "3",
+
+            "providerId": "1",
+
+            "imageUrl": "https://i.pinimg.com/1200x/03/8e/9f/038e9f5bf7a8c1e7060db614dc7122d3.jpg",
+
+            "isActive": true,
+
+            "createdAt": "2025-12-11T18:52:13Z",
+
+            "updatedAt": "2025-12-11T18:52:13Z"
+
+        },
+
+        {
+
+            "id": "9",
+
+            "sku": "ELEC-001",
+
+            "name": "Audífonos Bluetooth Sony",
+
+            "description": "Audífonos inalámbricos con cancelación de ruido",
+
+            "basePrice": 899.99,
+
+            "stock": 50,
+
+            "categoryId": "1",
+
+            "providerId": "1",
+
+            "imageUrl": "https://i.pinimg.com/736x/43/15/ae/4315ae69df9daa2550203db798b0d77f.jpg",
+
+            "isActive": true,
+
+            "createdAt": "2025-12-11T18:52:13Z",
+
+            "updatedAt": "2025-12-11T18:52:13Z"
+
+        },
+
+        {
+
+            "id": "10",
+
+            "sku": "ELEC-002",
+
+            "name": "Televisor Samsung 55\"",
+
+            "description": "Smart TV UHD 4K 55 pulgadas",
+
+            "basePrice": 4499.99,
+
+            "stock": 20,
+
+            "categoryId": "1",
+
+            "providerId": "1",
+
+            "imageUrl": "https://i.pinimg.com/736x/f8/aa/ee/f8aaee2246af1766abd50ed6723f70fd.jpg",
+
+            "isActive": true,
+
+            "createdAt": "2025-12-11T18:52:13Z",
+
+            "updatedAt": "2025-12-11T18:52:13Z"
+
+        }
+
+    ],
+
+    "total": 18,
+
+    "page": 1,
+
+    "pageSize": 10
+
+}
