@@ -1,0 +1,350 @@
+{
+    "externalLabel": "Proveedor Externo",
+    "groupNumber": 300,
+    "fxAvailable": true,
+    "baseCurrency": "GTQ",
+    "products": [
+        {
+            "id": 15,
+            "sku": "HOME-001",
+            "name": "Sartén Antiadherente 30cm",
+            "description": "Sartén de aluminio reforzado",
+            "imageBase64": "https://i.pinimg.com/736x/13/2f/34/132f34825cc266138a097bbe53ef217d.jpg",
+            "basePriceGtq": 89.99,
+            "stock": 60,
+            "providerName": "Proveedor Principal",
+            "isActive": true,
+            "categoryName": "Hogar",
+            "prices": {
+                "gtq": 89.99,
+                "usd": 11.76,
+                "mxn": 214.18,
+                "jpy": 1833.1
+            },
+            "priceGtq": 89.99
+        },
+        {
+            "id": 16,
+            "sku": "HOME-002",
+            "name": "Juego de Sábanas Queen",
+            "description": "Sábanas microfibra ultra suave",
+            "imageBase64": "https://i.pinimg.com/1200x/78/18/c2/7818c2d1efad1f9083e0790c0c255ed3.jpg",
+            "basePriceGtq": 159.99,
+            "stock": 40,
+            "providerName": "Proveedor Principal",
+            "isActive": true,
+            "categoryName": "Hogar",
+            "prices": {
+                "gtq": 159.99,
+                "usd": 20.91,
+                "mxn": 380.78,
+                "jpy": 3259
+            },
+            "priceGtq": 159.99
+        },
+        {
+            "id": 17,
+            "sku": "LAP-001",
+            "name": "Laptop Dell Inspiron 15",
+            "description": "Intel i5, 8GB RAM, 512GB SSD",
+            "imageBase64": "https://i.pinimg.com/736x/3a/70/02/3a7002b34101b95869af24324e7e0201.jpg",
+            "basePriceGtq": 4999.99,
+            "stock": 30,
+            "providerName": "Proveedor Principal",
+            "isActive": true,
+            "categoryName": "Laptops",
+            "prices": {
+                "gtq": 4999.99,
+                "usd": 653.59,
+                "mxn": 11899.98,
+                "jpy": 101849.8
+            },
+            "priceGtq": 4999.99
+        },
+        {
+            "id": 18,
+            "sku": "LAP-002",
+            "name": "Laptop Acer Nitro 5",
+            "description": "Ryzen 5, 16GB RAM, RTX 3050",
+            "imageBase64": "https://i.pinimg.com/1200x/7b/a0/67/7ba0674654efb4d3c2774e93e0a850d2.jpg",
+            "basePriceGtq": 6999.99,
+            "stock": 15,
+            "providerName": "Proveedor Principal",
+            "isActive": true,
+            "categoryName": "Laptops",
+            "prices": {
+                "gtq": 6999.99,
+                "usd": 915.03,
+                "mxn": 16659.98,
+                "jpy": 142589.8
+            },
+            "priceGtq": 6999.99
+        },
+        {
+            "id": 11,
+            "sku": "CLOTH-001",
+            "name": "Camisa Casual Hombre",
+            "description": "Camisa manga larga algodón",
+            "imageBase64": "https://i.pinimg.com/736x/56/69/cc/5669cc5fe4c738c827390796ea6bbbe2.jpg",
+            "basePriceGtq": 149.99,
+            "stock": 100,
+            "providerName": "Proveedor Principal",
+            "isActive": true,
+            "categoryName": "Ropa",
+            "prices": {
+                "gtq": 149.99,
+                "usd": 19.61,
+                "mxn": 356.98,
+                "jpy": 3055.3
+            },
+            "priceGtq": 149.99
+        },
+        {
+            "id": 12,
+            "sku": "CLOTH-002",
+            "name": "Pantalón Jeans Mujer",
+            "description": "Jeans stretch azul",
+            "imageBase64": "https://i.pinimg.com/736x/b8/f9/12/b8f912126d54d58ecb0ac6fc696b4a86.jpg",
+            "basePriceGtq": 199.99,
+            "stock": 80,
+            "providerName": "Proveedor Principal",
+            "isActive": true,
+            "categoryName": "Ropa",
+            "prices": {
+                "gtq": 199.99,
+                "usd": 26.14,
+                "mxn": 475.98,
+                "jpy": 4073.8
+            },
+            "priceGtq": 199.99
+        },
+        {
+            "id": 13,
+            "sku": "FOOD-001",
+            "name": "Arroz Blanco 5kg",
+            "description": "Arroz premium",
+            "imageBase64": "https://i.pinimg.com/736x/93/c2/5f/93c25f2f27c523c164d6f97b78d11acb.jpg",
+            "basePriceGtq": 45.5,
+            "stock": 200,
+            "providerName": "Proveedor Principal",
+            "isActive": true,
+            "categoryName": "Alimentos",
+            "prices": {
+                "gtq": 45.5,
+                "usd": 5.95,
+                "mxn": 108.29,
+                "jpy": 926.84
+            },
+            "priceGtq": 45.5
+        },
+        {
+            "id": 14,
+            "sku": "FOOD-002",
+            "name": "Aceite Vegetal 1L",
+            "description": "Aceite de cocina",
+            "imageBase64": "https://i.pinimg.com/1200x/03/8e/9f/038e9f5bf7a8c1e7060db614dc7122d3.jpg",
+            "basePriceGtq": 25,
+            "stock": 150,
+            "providerName": "Proveedor Principal",
+            "isActive": true,
+            "categoryName": "Alimentos",
+            "prices": {
+                "gtq": 25,
+                "usd": 3.27,
+                "mxn": 59.5,
+                "jpy": 509.25
+            },
+            "priceGtq": 25
+        },
+        {
+            "id": 9,
+            "sku": "ELEC-001",
+            "name": "Audífonos Bluetooth Sony",
+            "description": "Audífonos inalámbricos con cancelación de ruido",
+            "imageBase64": "https://i.pinimg.com/736x/43/15/ae/4315ae69df9daa2550203db798b0d77f.jpg",
+            "basePriceGtq": 899.99,
+            "stock": 50,
+            "providerName": "Proveedor Principal",
+            "isActive": true,
+            "categoryName": "Electrónica",
+            "prices": {
+                "gtq": 899.99,
+                "usd": 117.65,
+                "mxn": 2141.98,
+                "jpy": 18332.8
+            },
+            "priceGtq": 899.99
+        },
+        {
+            "id": 10,
+            "sku": "ELEC-002",
+            "name": "Televisor Samsung 55\"",
+            "description": "Smart TV UHD 4K 55 pulgadas",
+            "imageBase64": "https://i.pinimg.com/736x/f8/aa/ee/f8aaee2246af1766abd50ed6723f70fd.jpg",
+            "basePriceGtq": 4499.99,
+            "stock": 20,
+            "providerName": "Proveedor Principal",
+            "isActive": true,
+            "categoryName": "Electrónica",
+            "prices": {
+                "gtq": 4499.99,
+                "usd": 588.23,
+                "mxn": 10709.98,
+                "jpy": 91664.8
+            },
+            "priceGtq": 4499.99
+        },
+        {
+            "id": 1,
+            "sku": "LAPTOP-001",
+            "name": "Laptop Dell XPS 15",
+            "description": "Laptop de alto rendimiento con procesador Intel i7",
+            "imageBase64": "https://i.pinimg.com/1200x/68/6c/62/686c62e9940dec3da4e8d7d27d749297.jpg",
+            "basePriceGtq": 8500,
+            "stock": 15,
+            "providerName": "Proveedor Principal",
+            "isActive": true,
+            "categoryName": "Laptops",
+            "prices": {
+                "gtq": 8500,
+                "usd": 1111.11,
+                "mxn": 20230,
+                "jpy": 173145
+            },
+            "priceGtq": 8500
+        },
+        {
+            "id": 2,
+            "sku": "LAPTOP-002",
+            "name": "MacBook Pro 14\"",
+            "description": "MacBook Pro con chip M3",
+            "imageBase64": "https://i.pinimg.com/1200x/18/30/7d/18307dfde0f655618d822607bda8c931.jpg",
+            "basePriceGtq": 12000,
+            "stock": 8,
+            "providerName": "Proveedor Principal",
+            "isActive": true,
+            "categoryName": "Laptops",
+            "prices": {
+                "gtq": 12000,
+                "usd": 1568.63,
+                "mxn": 28560,
+                "jpy": 244440
+            },
+            "priceGtq": 12000
+        },
+        {
+            "id": 3,
+            "sku": "PHONE-001",
+            "name": "iPhone 15 Pro",
+            "description": "Smartphone Apple última generación",
+            "imageBase64": "https://i.pinimg.com/1200x/18/84/24/1884248df0286062436ea23d29ef5183.jpg",
+            "basePriceGtq": 9500,
+            "stock": 6,
+            "providerName": "Proveedor Principal",
+            "isActive": true,
+            "categoryName": "Smartphones",
+            "prices": {
+                "gtq": 9500,
+                "usd": 1241.83,
+                "mxn": 22610,
+                "jpy": 193515
+            },
+            "priceGtq": 9500
+        },
+        {
+            "id": 4,
+            "sku": "PHONE-002",
+            "name": "Samsung Galaxy S24",
+            "description": "Smartphone Samsung con cámara avanzada",
+            "imageBase64": "https://i.pinimg.com/1200x/5b/d8/93/5bd893c5ec4277bc4cff54fbb3e79afb.jpg",
+            "basePriceGtq": 7200,
+            "stock": 12,
+            "providerName": "Distribuidora Central",
+            "isActive": true,
+            "categoryName": "Smartphones",
+            "prices": {
+                "gtq": 7200,
+                "usd": 941.18,
+                "mxn": 17136,
+                "jpy": 146664
+            },
+            "priceGtq": 7200
+        },
+        {
+            "id": 5,
+            "sku": "PHONE-003",
+            "name": "Xiaomi 14 Pro",
+            "description": "Smartphone Xiaomi de gama alta",
+            "imageBase64": "https://i.pinimg.com/1200x/be/37/b7/be37b7fd420109b0b6089e5ad45e3853.jpg",
+            "basePriceGtq": 5500,
+            "stock": 20,
+            "providerName": "Distribuidora Central",
+            "isActive": true,
+            "categoryName": "Smartphones",
+            "prices": {
+                "gtq": 5500,
+                "usd": 718.95,
+                "mxn": 13090,
+                "jpy": 112035
+            },
+            "priceGtq": 5500
+        },
+        {
+            "id": 6,
+            "sku": "ACC-001",
+            "name": "Audífonos Sony WH-1000XM5",
+            "description": "Audífonos con cancelación de ruido",
+            "imageBase64": "https://i.pinimg.com/1200x/55/c6/a6/55c6a6ca7eae646fb40ba273d246a18a.jpg",
+            "basePriceGtq": 2800,
+            "stock": 25,
+            "providerName": "Importadora Global",
+            "isActive": true,
+            "categoryName": "Accesorios",
+            "prices": {
+                "gtq": 2800,
+                "usd": 366.01,
+                "mxn": 6664,
+                "jpy": 57036
+            },
+            "priceGtq": 2800
+        },
+        {
+            "id": 7,
+            "sku": "ACC-002",
+            "name": "Mouse Logitech MX Master 3",
+            "description": "Mouse inalámbrico ergonómico",
+            "imageBase64": "https://i.pinimg.com/736x/0d/36/f4/0d36f4d01502c0f611e31e8bfec22b14.jpg",
+            "basePriceGtq": 850,
+            "stock": 30,
+            "providerName": "Importadora Global",
+            "isActive": true,
+            "categoryName": "Accesorios",
+            "prices": {
+                "gtq": 850,
+                "usd": 111.11,
+                "mxn": 2023,
+                "jpy": 17314.5
+            },
+            "priceGtq": 850
+        },
+        {
+            "id": 8,
+            "sku": "ACC-003",
+            "name": "Teclado Mecánico Keychron K8",
+            "description": "Teclado mecánico inalámbrico",
+            "imageBase64": "https://i.pinimg.com/1200x/6a/e9/34/6ae9347304d35e657f0f0ad225d3f3d4.jpg",
+            "basePriceGtq": 1200,
+            "stock": 18,
+            "providerName": "Importadora Global",
+            "isActive": true,
+            "categoryName": "Accesorios",
+            "prices": {
+                "gtq": 1200,
+                "usd": 156.86,
+                "mxn": 2856,
+                "jpy": 24444
+            },
+            "priceGtq": 1200
+        }
+    ]
+}
